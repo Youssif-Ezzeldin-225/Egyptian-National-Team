@@ -98,7 +98,7 @@
     }
 
     .section--dark {
-      background-color: var(--obsidian);
+      background-color: #2b0100;
       color: var(--white);
     }
 
@@ -190,7 +190,7 @@
       z-index: 1000;
       background-color: rgba(17, 17, 20, 0.96);
       backdrop-filter: blur(8px);
-      border-bottom: 2px solid var(--gold);
+      border-bottom: 2px solid #800000;
     }
 
     .nav-bar {
@@ -233,9 +233,13 @@
       font-size: 0.72rem;
       letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: #e00000;
     }
-
+    .brand-logo {
+      width: 42px;
+      height: 46px;
+      flex-shrink: 0;
+    }
     /* Hidden Checkbox for Pure CSS Mobile Drawer */
     .nav-toggle {
       position: absolute;
@@ -367,7 +371,7 @@
     }
 
     .hero-title span {
-      color: var(--gold);
+      color: #a70c0c;
       display: block;
     }
 
@@ -518,7 +522,7 @@
     .identity-story p {
       color: var(--text-muted);
       margin-bottom: 1rem;
-    }
+    } 
 
     .identity-story p:last-child {
       margin-bottom: 0;
@@ -528,8 +532,8 @@
       display: inline-block;
       margin-top: 0.5rem;
       padding: 0.35rem 0.85rem;
-      background-color: var(--obsidian);
-      color: var(--gold-light);
+      background-color: #470200;
+      color: var(--gold);
       border-radius: var(--radius-sm);
       font-weight: 600;
       font-size: 0.95rem;
@@ -582,7 +586,7 @@
        6. PURE CSS TABBED SHOWCASE (RADIO INPUTS + :CHECKED SIBLINGS)
        ========================================================================== */
     .tabs-wrapper {
-      background-color: var(--obsidian-elevated);
+      background-color: rgb(85, 0, 0);
       border: 1px solid rgba(212, 175, 55, 0.3);
       border-radius: var(--radius-lg);
       padding: 1.75rem;
@@ -876,7 +880,7 @@
     }
 
     .legend-card {
-      background-color: var(--obsidian-card);
+      background-color: #7c0000;
       border: 1px solid rgba(212, 175, 55, 0.28);
       border-radius: var(--radius-md);
       padding: 1.5rem;
@@ -905,9 +909,9 @@
       margin-bottom: 0.5rem;
     }
 
-    .legend-bio {
+    .legend-bio { 
       font-size: 0.92rem;
-      color: var(--text-light-muted);
+      color: #ffb2b2;
     }
 
     /* ==========================================================================
@@ -1201,14 +1205,7 @@
   <header class="site-header">
     <div class="container nav-bar">
       <a href="#top" class="brand" aria-label="The Pharaohs Home">
-        <!-- Inline SVG Stylized Pharaohs Shield Emblem -->
-        <svg class="brand-emblem" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M32 3L59 13V34C59 51 47.5 62.5 32 69C16.5 62.5 5 51 5 34V13L32 3Z" fill="#C8102E" stroke="#D4AF37" stroke-width="3.5" />
-          <path d="M32 8L53 16V33.5C53 47 43.5 56.5 32 62C20.5 56.5 11 47 11 33.5V16L32 8Z" fill="#111114" />
-          <!-- Stylized Golden Eagle / Wings -->
-          <path d="M32 18L36 25H48L39 32L43 43L32 36L21 43L25 32L16 25H28L32 18Z" fill="#D4AF37" />
-          <circle cx="32" cy="49" r="5" fill="#FFFFFF" stroke="#D4AF37" stroke-width="1.5" />
-        </svg>
+  <img src="https://thumb.wikimedia.org/wikipedia/en/thumb/f/f8/Egyptian_Football_Association_logo.svg/1280px-Egyptian_Football_Association_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="Egypt National Team Logo" class="brand-logo" />
         <div class="brand-text">
           <span class="brand-title">THE PHARAOHS</span>
           <span class="brand-sub">Egypt National Team</span>
@@ -1261,35 +1258,7 @@
 
           <div class="hero-visual">
             <div class="crest-showcase">
-              <!-- Large Inline SVG Pharaohs Crest & Crown -->
-              <svg viewBox="0 0 220 250" width="240" height="270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stylized Egypt National Team Pharaohs Emblem">
-                <!-- 7 Golden Stars for 7 AFCON Titles -->
-                <g fill="#D4AF37">
-                  <polygon points="110,8 113,16 121,16 115,21 117,29 110,24 103,29 105,21 99,16 107,16" />
-                  <polygon points="82,14 84.5,20 91,20 86,24 88,30 82,26 76,30 78,24 73,20 79.5,20" />
-                  <polygon points="138,14 140.5,20 147,20 142,24 144,30 138,26 132,30 134,24 129,20 135.5,20" />
-                  <polygon points="56,26 58,31 63,31 59,34 60.5,39 56,36 51.5,39 53,34 49,31 54,31" />
-                  <polygon points="164,26 166,31 171,31 167,34 168.5,39 164,36 159.5,39 161,34 157,31 162,31" />
-                  <polygon points="36,44 37.5,48 42,48 38.5,50.5 40,55 36,52.5 32,55 33.5,50.5 30,48 34.5,48" />
-                  <polygon points="184,44 185.5,48 190,48 186.5,50.5 188,55 184,52.5 180,55 181.5,50.5 178,48 182.5,48" />
-                </g>
-                <!-- Outer Gold-Bordered Shield -->
-                <path d="M110 46L184 72V132C184 184 152 218 110 238C68 218 36 184 36 132V72L110 46Z" fill="#111114" stroke="#D4AF37" stroke-width="6" />
-                <!-- National Tricolor Vertical Bands -->
-                <clipPath id="shield-clip">
-                  <path d="M110 55L175 78V131C175 178 147 209 110 227C73 209 45 178 45 131V78L110 55Z" />
-                </clipPath>
-                <g clip-path="url(#shield-clip)">
-                  <rect x="45" y="55" width="44" height="175" fill="#C8102E" />
-                  <rect x="89" y="55" width="42" height="175" fill="#FFFFFF" />
-                  <rect x="131" y="55" width="44" height="175" fill="#111114" />
-                </g>
-                <!-- Golden Eagle Emblem Centerpiece -->
-                <path d="M110 86L118 104H148L125 121L134 148L110 132L86 148L95 121L72 104H102L110 86Z" fill="#D4AF37" stroke="#111114" stroke-width="2.5" />
-                <!-- Football Accent -->
-                <circle cx="110" cy="178" r="18" fill="#FFFFFF" stroke="#111114" stroke-width="3" />
-                <polygon points="110,167 118,173 115,183 105,183 102,173" fill="#111114" />
-              </svg>
+              <img src="https://thumb.wikimedia.org/wikipedia/en/thumb/f/f8/Egyptian_Football_Association_logo.svg/1280px-Egyptian_Football_Association_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="the Egyptian National Team">
             </div>
           </div>
         </div>
@@ -1335,7 +1304,7 @@
           <article class="identity-story">
             <h3>The Pride of the Nile</h3>
             <p>
-              Affiliated with FIFA since <strong>1923</strong> and a proud founding member of the Confederation of African Football (CAF) in <strong>1957</strong>, Egypt made global football history as the <strong>first African and Arab nation to ever compete in a FIFA World Cup</strong> at Italy 1934.
+              Affiliated with FIFA since <strong>1923</strong> and a proud founding member of the Confederation of African Football (CAF) in <strong>1957</strong>, Egypt made global football history as the <span style="color:var(--gold)"><strong>first African and Arab nation to ever compete in a FIFA World Cup</strong></span> at Italy 1934.
             </p>
             <p>
               Playing their iconic home fixtures beneath the roaring stands of <strong>Cairo International Stadium</strong>, The Pharaohs combine technical flair, tactical resilience, and an unmatched winning pedigree across generations.
